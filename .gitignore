@@ -1,0 +1,55 @@
+# STM32-Tillage-Attitude-Monitor
+
+# Build output
+*.axf
+*.crf
+*.d
+*.Dep
+*.iex
+*.ihex
+*.lf
+*.lnp
+*.o
+*.obj
+*.plg
+*.sct
+*.tra
+*.txt
+*.uvguix.*
+*.uvoptx
+*.uvprojx
+DebugConfig/
+Listings/
+Objects/
+*.map
+*.hex
+*.bin
+
+# C/C++ build artifacts
+*.o
+*.obj
+*.elf
+*.map
+*.lst
+*.swp
+*.bak
+*.backup
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+~*
+
+# Keil specific
+*.uvmpw
+*.bak
+*.lst
